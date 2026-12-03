@@ -1,23 +1,23 @@
-
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
 
-    <!-- Camera Permission -->
+    <!-- Camera Access -->
     <key>NSCameraUsageDescription</key>
-    <string>FundyList needs access to your camera so you can take profile pictures, identity document photos, and portfolio photos.</string>
+    <string>FundyList uses your camera to take profile photos, capture identity document images, and take photos of completed projects for your professional portfolio.</string>
 
-    <!-- Photo Library Permission -->
+    <!-- Photo Library Access -->
     <key>NSPhotoLibraryUsageDescription</key>
-    <string>FundyList needs access to your photo library so you can upload profile pictures, identity document images, and portfolio photos.</string>
+    <string>FundyList accesses your photo library so you can select and upload profile photos, identity document images, and portfolio photos.</string>
 
-    <!-- Location Permissions -->
+    <!-- Location Access While Using the App -->
     <key>NSLocationWhenInUseUsageDescription</key>
-    <string>FundyList uses your location while you use the app to help connect you with nearby professionals and identify your service location.</string>
+    <string>FundyList uses your location while you use the app to identify your service area and help connect you with nearby clients and professionals.</string>
 
+    <!-- Background and Always Location Access -->
     <key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
-    <string>FundyList uses location-related features to help connect clients with nearby professionals when required.</string>
+    <string>FundyList uses location access when required by location-based features to support connections between clients and nearby professionals.</string>
 
     <key>CADisableMinimumFrameDurationOnPhone</key>
     <true/>
