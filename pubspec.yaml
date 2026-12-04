@@ -1,71 +1,75 @@
-name: fundylist
-description: "Online Marketplace"
+  name: fundylist
+  description: "Online Marketplace"
 
-publish_to: 'none'
+  publish_to: 'none'
 
-version: 2.0.0+28
+  # App version: 2.0.1
+  # Build number: 29
+  version: 2.0.1+29
 
-environment:
-  sdk: ">=3.11.5 <4.0.0"
+  environment:
+    sdk: ">=3.11.5 <4.0.0"
 
-dependencies:
+  dependencies:
+    flutter:
+      sdk: flutter
+
+    # UI and icons
+    cupertino_icons: ^1.0.8
+
+    # API communication
+    http: ^1.6.0
+    shared_preferences: ^2.5.6
+
+    # Profile picture and document uploads
+    image_picker: ^1.1.2
+    file_picker: ^10.0.0
+
+    # Lottie animations
+    lottie: ^3.3.2
+
+    # International phone numbers
+    intl_phone_field: ^3.2.0
+
+    # GPS location
+    geolocator: ^14.0.0
+    geocoding: ^4.0.0
+    google_maps_flutter: ^2.10.0
+
+    # Local notifications
+    flutter_local_notifications: ^19.0.0
+
+    # URL launcher
+    url_launcher: ^6.3.3
+
+  dev_dependencies:
+    flutter_test:
+      sdk: flutter
+
+    flutter_lints: ^6.0.0
+
+    # App launcher icon generator
+    flutter_launcher_icons: ^0.14.4
+
+  # Launcher icon configuration
+  flutter_launcher_icons:
+    android: true
+    ios: true
+    image_path: "assets/logo1.png"
+    adaptive_icon_background: "#FFFFFF"
+    adaptive_icon_foreground: "assets/logo1.png"
+    remove_alpha_ios: true
+
+  # Flutter configuration
   flutter:
-    sdk: flutter
+    uses-material-design: true
 
-  # UI and icons
-  cupertino_icons: ^1.0.8
-
-  # API communication
-  http: ^1.6.0
-  shared_preferences: ^2.5.6
-
-  # Profile picture and document uploads
-  image_picker: ^1.1.2
-  file_picker: ^10.0.0
-
-  # Lottie animations
-  lottie: ^3.3.2
-
-  # International phone numbers
-  intl_phone_field: ^3.2.0
-
-  # GPS location
-  geolocator: ^14.0.0
-  geocoding: ^4.0.0
-  google_maps_flutter: ^2.10.0
-
-  # Local notifications
-  flutter_local_notifications: ^19.0.0
-  url_launcher: ^6.3.3
-
-dev_dependencies:
-  flutter_test:
-    sdk: flutter
-
-  flutter_lints: ^6.0.0
-
-  # App launcher icon generator
-  flutter_launcher_icons: ^0.14.4
-
-# Launcher icon configuration
-flutter_launcher_icons:
-  android: true
-  ios: true
-  image_path: "assets/logo1.png"
-  adaptive_icon_background: "#FFFFFF"
-  adaptive_icon_foreground: "assets/logo1.png"
-  remove_alpha_ios: true
-
-# Flutter configuration
-flutter:
-  uses-material-design: true
-
-  # FundyList assets
-  assets:
-    - assets/logo1.png
-    - assets/logo.png
-    - assets/animations/profile.json
-    - assets/animations/profiles.json
-    - assets/animations/plumbing.json
-    - assets/animations/working.json
-    - assets/animations/couple.json
+    # FundyList assets
+    assets:
+      - assets/logo1.png
+      - assets/logo.png
+      - assets/animations/profile.json
+      - assets/animations/profiles.json
+      - assets/animations/plumbing.json
+      - assets/animations/working.json
+      - assets/animations/couple.json
